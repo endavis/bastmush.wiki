@@ -40,10 +40,16 @@ This is a repository for [Mushclient](http://mushclient.com) scripts.  Some of t
 
 - A: The miniwindows come with two popup menus
  - Left click for the miniwindow menu where features of the miniwindow can be changed, commands can be run, and the miniwindow reset
+
   [[images/miniwin/windowmenu.png]]
+
  - Right click for the plugin menu where variables can be changed, commands can be run, and the plugin can be reset
+
   [[images/miniwin/pluginmenu.png]]
+
 - B: The tabbar, where different tabs can be clicked on to see different information
 - C: The button to shade the window
+
   [[images/miniwin/miniwin-shade.png]]
+
 - D: The button to close the window
