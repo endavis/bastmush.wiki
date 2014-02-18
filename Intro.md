@@ -4,7 +4,7 @@
 
 This is a repository for [Mushclient](http://mushclient.com) scripts.  Some of them are modified plugins and most of them are geared toward [Aardwolf Mud](http://aardwolf.com).
 
-** These plugins require at least version MUSHclient version 4.6 or greater, but I would suggest the latest version **
+**These plugins require at least version MUSHclient version 4.6 or greater, but I would suggest the latest version**
 
   [[images/miniwin/miniwin.png]]
 
