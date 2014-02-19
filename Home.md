@@ -1,3 +1,5 @@
+[![Project Stats](https://www.ohloh.net/p/bastmush/widgets/project_thin_badge.gif)](https://www.ohloh.net/p/bastmush)
+
 A repository for Mushclient scripts.  Look at the wiki for specific instructions. Please see the [Intro] page.  If you would like to create plugins based on bastmush, please see [[CreatingPluginsBasedOnBastmush]]
 
 ### *Latest version is 2090*
@@ -7,7 +9,6 @@ A repository for Mushclient scripts.  Look at the wiki for specific instructions
    - bug fix: can now add/remove portals to eqSets
  - update_checker
    - new: change download and version url to github
-
 
 For the full changes in each version see: https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt
 
@@ -22,4 +23,3 @@ Miniwindow Hints (also see the [[Intro]] page):
  * the entire titlebar can be used to drag the miniwindow
   
 [[images/client/mushclient.png]]
-
