@@ -2,14 +2,6 @@
 
 A repository for Mushclient scripts.  Look at the wiki for specific instructions. Please see the [Intro] page.  If you would like to create plugins based on bastmush, please see [[CreatingPluginsBasedOnBastmush]]
 
-### *Latest version is 2090*
- - bast_hunt
-   - new: added new hunt messages
- - lua/aardutils
-   - bug fix: can now add/remove portals to eqSets
- - update_checker
-   - new: change download and version url to github
-
 For the full changes in each version see: https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt
 
 KNOWN ISSUES:
