@@ -1,5 +1,3 @@
-[![Project Stats](https://www.ohloh.net/p/bastmush/widgets/project_thin_badge.gif)](https://www.ohloh.net/p/bastmush)
-
 A repository for Mushclient scripts.  Look at the wiki for specific instructions. Please see the [Intro] page.  If you would like to create plugins based on bastmush, please see [[CreatingPluginsBasedOnBastmush]]
 
 For the full changes in each version see: https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt
