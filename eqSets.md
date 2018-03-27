@@ -6,7 +6,7 @@
 - [Examples](#examples)
 - [Help](#help)
 
-## Introduction
+# Introduction
 
 - This plugin creates eq sets of two types
   - Level
@@ -14,23 +14,23 @@
   - Named
     - These sets can be created with any eq and worn
 
-## Installation
+# Installation
 
 - See the [[Installation]] Page
 - The command for this plugin is `eqs`
 
-## Restoring a previous backup
+# Restoring a previous backup
 
 - Please see the [eqDB] page
 
-## Troubleshooting
+# Troubleshooting
 
 - If you can't add an item to a level set, make sure eqDB is loaded and type `eqdb refresh`
 - for help on a specific command, run ```eqs <cmd> help`
 
-## Examples
+# Examples
 
-## Help
+# Help
 ```
     ------- Creating, Modifying and Deleting -------
     list            : list eqsets
