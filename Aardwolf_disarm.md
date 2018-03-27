@@ -1,27 +1,32 @@
-## Table of Contents
-- [Introduction](#introduction)
-- [Differences from Onoitsu2's Plugin](#differences-from-onoitsu2-s-plugin)
-- [Installation](#installation)
-- [Troubleshooting](#troubleshooting)
-- [Help](#help)
-## Introduction
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|Aardwolf_disarm#introduction]]</li>
+<li>[[Differences from Onoitsu2's Plugin|Aardwolf_disarm#differences-from-onoitsu2-s-plugin]]</li>
+<li>[[Installation|Aardwolf_disarm#installation]]</li>
+<li>[[Troubleshooting|Aardwolf_disarm#Troubleshooting]]</li>
+<li>[[Help|Aardwolf_disarm#help]]</li>
+</ul>
+</p></details>
+
+# Introduction
 
 - Author: Onoitsu2/Bast
 - disarm and weaponswitch plugin
 
-## Differences from Onoitsu2's Plugin
+# Differences from Onoitsu2's Plugin
 
 - uses invmon to tell what the current weapon is
 
-## Installation
+# Installation
 
 - See the [[Installation]] Page
 
-## Troubleshooting
+# Troubleshooting
 
 - Nothing for now
 
-## Help
+# Help
 
  ```
 /**
