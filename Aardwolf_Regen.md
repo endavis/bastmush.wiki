@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 - [README](#readme)
 - [Introduction](#introduction)
 - [Installation](#installation)
