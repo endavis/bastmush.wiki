@@ -6,81 +6,88 @@
 [[Creating Plugins Based On Bastmush|CreatingPluginsBasedOnBastmush]]<br>
 <details><summary>Bastmush Plugins</summary>
 <p>
-  [[Aardwolf_Regen]]<br>
-  [[Aardwolf_disarm]]<br>
-  [[bast_spellup]]<br>
-  [[combattracker]]<br>
-  [[bast_hunt]]<br>
-  [[eqSets]]<br>
-  [[miniwin_cp]]<br>
-  [[miniwin_double]]<br>
-  [[miniwin_daily]]<br>
-  [[miniwin_events]]<br>
-  [[miniwin_eq]]<br>
-  [[miniwin_example]]<br>
-  [[miniwin_gq]]<br>
-  [[miniwin_map]]<br>
-  [[miniwin_moons]]<br>
-  [[miniwin_notes]]<br>
-  [[miniwin_help]]<br>
-  [[miniwin_noexp]]<br>
-  [[miniwin_quest]]<br>
-  [[miniwin_spellup]]<br>
-  [[miniwin_stats]]<br>
-  [[miniwin_tabbar]]<br>
-  [[notes]]<br>
-  [[planesmobs]]<br>
-  [[pluginlist]]<br>
-  [[setupchar]]<br>
-  [[StatDB]]<br>
-  [[Stat Monitor]]<br>
+<ul>
+<li>[[Aardwolf_Regen]]<\li>
+<li>[[Aardwolf_disarm]]<\li>
+<li>[[bast_spellup]]<\li>
+<li>[[combattracker]]<\li>
+<li>[[bast_hunt]]<\li>
+<li>[[eqSets]]<\li>
+<li>[[miniwin_cp]]<\li>
+<li>[[miniwin_double]]<\li>
+<li>[[miniwin_daily]]<\li>
+<li>[[miniwin_events]]<\li>
+<li>[[miniwin_eq]]<\li>
+<li>[[miniwin_example]]<\li>
+<li>[[miniwin_gq]]<\li>
+<li>[[miniwin_map]]<\li>
+<li>[[miniwin_moons]]<\li>
+<li>[[miniwin_notes]]<\li>
+<li>[[miniwin_help]]<\li>
+<li>[[miniwin_noexp]]<\li>
+<li>[[miniwin_quest]]<\li>
+<li>[[miniwin_spellup]]<\li>
+<li>[[miniwin_stats]]<\li>
+<li>[[miniwin_tabbar]]<\li>
+<li>[[notes]]<\li>
+<li>[[planesmobs]]<\li>
+<li>[[pluginlist]]<\li>
+<li>[[setupchar]]<\li>
+<li>[[StatDB]]<\li>
+<li>[[Stat Monitor]]<\li>
 </p>
 </details>
 <details><summary>Internal bastmush Plugins (do not load these unless needed)</summary>
 <p>
-[[areaDB]]<br>
-[[broadcast_cp]]<br>
-[[broadcast_double]]<br>
-[[broadcast_daily]]<br>
-[[broadcast_idle]]<br>
-[[broadcast_gq]]<br>
-[[broadcast_kills]]<br>
-[[broadcast_invmon]]<br>
-[[broadcast_noexp]]<br>
-[[broadcast_level]]<br>
-[[broadcast_runto]]<br>
-[[broadcast_quest]]<br>
-[[broadcast_state]]<br>
-[[broadcast_spellsskills]]<br>
-[[broadcast_whois]]<br>
-[[fix]]<br>
-[[update_checker]]<br>
+<ul>
+<li>[[areaDB]]<\li>
+<li>[[broadcast_cp]]<\li>
+<li>[[broadcast_double]]<\li>
+<li>[[broadcast_daily]]<\li>
+<li>[[broadcast_idle]]<\li>
+<li>[[broadcast_gq]]<\li>
+<li>[[broadcast_kills]]<\li>
+<li>[[broadcast_invmon]]<\li>
+<li>[[broadcast_noexp]]<\li>
+<li>[[broadcast_level]]<\li>
+<li>[[broadcast_runto]]<\li>
+<li>[[broadcast_quest]]<\li>
+<li>[[broadcast_state]]<\li>
+<li>[[broadcast_spellsskills]]<\li>
+<li>[[broadcast_whois]]<\li>
+<li>[[fix]]<\li>
+<li>[[update_checker]]<\li>
+</ul>
 </p>
 </details>
 <details><summary>Support files for bastmush</summary>
 <p>
-[[objectlua]]<br>
-[[aardutils]]<br>
-[[aarddb]]<br>
-[[colours]]<br>
-[[chardb]]<br>
-[[findfile]]<br>
-[[eqdb]]<br>
-[[ldplugin]]<br>
-[[formatitem]]<br>
-[[miniwin]]<br>
-[[mastertab]]<br>
-[[pluginhelper]]<br>
-[[phelpobject]]<br>
-[[stringfuncs]]<br>
-[[sqlitedb]<br>
-[[verify]]<br>
-[[tablefuncs]]<br>
+<ul>
+<li>[[objectlua]]<\li>
+<li>[[aardutils]]<\li>
+<li>[[aarddb]]<\li>
+<li>[[colours]]<\li>
+<li>[[chardb]]<\li>
+<li>[[findfile]]<\li>
+<li>[[eqdb]]<\li>
+<li>[[ldplugin]]<\li>
+<li>[[formatitem]]<\li>
+<li>[[miniwin]]<\li>
+<li>[[mastertab]]<\li>
+<li>[[pluginhelper]]<\li>
+<li>[[phelpobject]]<\li>
+<li>[[stringfuncs]]<\li>
+<li>[[sqlitedb]]<\li>
+<li>[[verify]]<\li>
+<li>[[tablefuncs]]<\li>
+</ul>
 </p>
 </details>
 <details><summary>Modified Plugins from other sources</summary>
 <p>
-  [[Potion Quaffer]]
+<ul>
+<li>[[Potion Quaffer]]<\li>
+</ul>
 </p>
 </details>
 
