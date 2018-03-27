@@ -1,3 +1,11 @@
+# Table of Contents
+- [An intro to the scripts that are here.](#an-intro-to-the-scripts-that-are-here)
+- [Shout Outs](#shout-outs)
+- [miniwindow plugins notes](#miniwindow-plugins-notes)
+  * [Layering](#layering)
+    + [No Aardwolf MUSHclient](#no-aardwolf-mushclient)
+    + [Aardwolf MUSHclient](#aardwolf-mushclient)
+- [Screenshots](#screenshots)
 # An intro to the scripts that are here.
 
 This is a repository for [Mushclient](http://mushclient.com) scripts.  Some of them are modified plugins and most of them are geared toward [Aardwolf Mud](http://aardwolf.com).
