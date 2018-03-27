@@ -12,7 +12,7 @@
 * This plugin will wear a regen ring when in a room that is added or when sleeping or when going client afk
 
 ## Installation
-* see the [Installation] page, then load this plugin
+* see the [[Installation]] page, then load this plugin
 * The default command for this plugin is `regen`
 
 ## Usage
