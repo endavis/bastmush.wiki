@@ -4,7 +4,7 @@
 [[Troubleshooting]]<br>
 [[Tips For VI Users|TipsForVIUsers]]<br>
 [[FAQ]]<br>
-[[Creating Plugins Based On Bastmush]]<br>
+[[Creating Plugins Based On Bastmush|CreatingPluginsBasedOnBastmush]]<br>
 <details><summary>Bastmush Plugins</summary>
 <p>
   [[Aardwolf_Regen]]<br>
