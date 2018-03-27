@@ -1,22 +1,26 @@
-## Table of Contents
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Troubleshooting](#troubleshooting)
-- [Examples](#examples)
-- [Help](#help)
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|combattracker#introduction]]</li>
+<li>[[Installation|combattracker#installation]]</li>
+<li>[[Troubleshooting|combattracker#troubleshooting]]</li>
+<li>[[Examples|combattracker#examples]]</li>
+<li>[[Help|combattracker#help]]</li>
+</ul>
+</p></details>
 
-## Introduction
+# Introduction
 
 - a plugin to track simple combat stats
 
-## Installation
+# Installation
 
 - See the [[Installation]] Page
 - The command for this plugin is `btr`
 
-## Troubleshooting
+# Troubleshooting
 
-## Examples
+# Examples
 
 - `btr last` will return the stats for the last mob you killed
 - `btr last 1` will return the stats for the second to last mob you killed, increase to 2 for the next mob, then 3, etc.
@@ -33,7 +37,7 @@ cleave               :     13        7398    ( 58%)       0       569
 Total                :     21       12808    (100%)       0       610
 ------------------------------------------------------------------------
 ```
-## Help
+# Help
 ```
     ------- Get information about damage -------
     last            : show stats for last combat
