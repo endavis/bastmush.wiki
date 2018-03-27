@@ -1,4 +1,3 @@
-# Table of Contents
 [[Intro]]<br>
 [[Installation]]<br>
 [[Troubleshooting]]<br>
