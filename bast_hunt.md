@@ -1,17 +1,21 @@
-## Table of Contents
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Other things to look for](#other-things-to-look-for)
-- [Troubleshooting](#troubleshooting)
-- [Examples](#examples)
-- [Help](#help)
-- [Variables](#variables)
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|bast_hunt#introduction]]</li>
+<li>[[Installation|bast_hunt#installation]]</li>
+<li>[[Other things to look for|bast_hunt#other-things-to-look-for]]</li>
+<li>[[Troubleshooting|bast_hunt#troubleshooting]]</li>
+<li>[[Examples|bast_hunt#examples]]</li>
+<li>[[Help|bast_hunt#help]]</li>
+<li>[[Variables|bast_hunt#variables]]</li>
+</ul>
+</p></details>
 
-## Introduction
+# Introduction
 
 - Implements autohunt and hunttrick (help hunttrick)
 
-## Installation
+# Installation
 
 - See the [[Installation]] Page
 - The command for this plugin is `bh`
@@ -19,22 +23,22 @@
 - `ht` to `bh trick`
 - `ha` to `bh auto`
 
-## Other things to look for
+# Other things to look for
 
 - set the automapper variable to true to do an automatic 'mapper area (room)' when using hunttrick
 - `bh set automapper true`
 
-## Troubleshooting
+# Troubleshooting
 
 - if something goes wrong, reload the plugin, that usually fixes it
 
-## Examples
+# Examples
 
 - `ha guard` - autohunt guard
 - `ht princess` - use the hunt trick to find the princess
 - `bh stop` - stop doing the autohunt/hunt trick
 
-## Help
+# Help
 ```
     ------- Hunting -------
     auto            : autohunt a mob
@@ -42,7 +46,7 @@
     stop            : stop the hunt
     off             : stop the hunt
 ```
-## Variables
+# Variables
 ```
     Specific settings for this plugin
     automapper                     : true                 - do an automatic 'mapper area (room)' when using hunttrick
