@@ -1,10 +1,14 @@
-## Table of Contents
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Restoring a previous backup](#restoring-a-previous-backup)
-- [Troubleshooting](#troubleshooting)
-- [Examples](#examples)
-- [Help](#help)
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|eqSets#introduction]]</li>
+<li>[[Installation|eqSets#installation]]</li>
+<li>[[Restoring a previous backup|eqSets#restoring-a-previous-backup]]</li>
+<li>[[Troubleshooting|eqSets#troubleshooting]]</li>
+<li>[[Examples|eqSets#examples]]</li>
+<li>[[Help|eqSets#help]]</li>
+</ul>
+</p></details>
 
 # Introduction
 
