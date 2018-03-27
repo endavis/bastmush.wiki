@@ -3,7 +3,7 @@ A repository for Mushclient scripts.  Look at the wiki for specific instructions
 For the full changes in each version see: https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt
 
 KNOWN ISSUES:
- * if you are having issues with spellup or with the cp miniwin cutting off mobs or any of my plugins, first try this: put a %c at the end of your prompt (and bprompt) and turn off promptflags ("plugins load fix", wait, "fix prompt")
+ * if you are having issues with spellup or with the cp miniwin cutting off mobs or any of my plugins, first try this: put a %c at the end of your prompt (and bprompt) and turn off promptflags (`plugins load fix`, wait, `fix prompt`)
 
 Miniwindow Hints (also see the [[Intro]] page):
  * If the titlebar is hidden, the top left corner will be the menu
