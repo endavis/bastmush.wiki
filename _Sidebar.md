@@ -2,7 +2,7 @@
 [[Intro]]<br>
 [[Installation]]<br>
 [[Troubleshooting]]<br>
-[[TipsForVIUsers]](Tips for VI Users)<br>
+[[Tips For VI Users|TipsForVIUsers]]<br>
 [[FAQ]]<br>
 [[Creating Plugins Based On Bastmush]]<br>
 <details><summary>Bastmush Plugins</summary>
