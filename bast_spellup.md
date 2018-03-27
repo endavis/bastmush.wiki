@@ -1,18 +1,21 @@
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|bast_spellup#introduction]]</li>
+<li>[[Features|bast_spellup#features]]</li>
+<li>[[Installation|bast_spellup#installation]]</li>
+<li>[[Help|bast_spellup#help]]</li>
+<li>[[Variables|bast_spellup#variables]]</li>
+<li>[[Walkthrough|bast_spellup#walkthrough]]</li>
+</ul>
+</p></details>
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Features](#features)
-- [Installation](#installation)
-- [Help](#help)
-- [Variables](#variables)
-- [Walkthrough](#walkthrough)
-
-## Introduction
+# Introduction
 
 - This plugin is the command line part of my new spellup plugin
 - Most of the actions can be done from the miniwin_spellup
 
-## Features
+# Features
 
 - ability to add skills along with spells
 - disable/enable specific spellups
@@ -24,13 +27,13 @@
 - fast option which is basically the mud version of the spellup, It looks through all your spellups and casts the ones that can be cast on others and you have practiced
 - Can toggle spells/skills to be spellups clientside although they are not spellups on the mudside, For example, stealth.
 
-## Installation
+# Installation
 
 - See the [[Installation]] Page
 - The default command for this plugin is `bsp`
 - for help on a specific command, "`bsp <cmd> help`"
 
-## Help
+# Help
 
 - the default cmd alias is `bsp`
 - For spells with multiple words, surround the spell with single quotes or use the sn
@@ -69,13 +72,13 @@
     refresh         : refresh affected spells
      ```
     
-## Variables 
+# Variables 
 ```
     Specific settings for this plugin
     autoprac                       : false                - auto practice skills/spells in your spellup list
     practo                         : 85                   - the percentage to practice spells to
 ```
-## Walkthrough
+# Walkthrough
 
 - This is the export of my current spellups
 ```
