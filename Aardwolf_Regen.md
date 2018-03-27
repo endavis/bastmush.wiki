@@ -1,9 +1,14 @@
-## Table of Contents
-- [README](#readme)
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Help](#help)
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[README|Aardwolf_Regen#readme]]</li>
+<li>[[Introduction|Aardwolf_Regen#introduction]]</li>
+<li>[[Installation|Aardwolf_Regen#installation]]</li>
+<li>[[Usage|Aardwolf_Regen#usage]]</li>
+<li>[[Help|Aardwolf_Regen#help]]</li>
+</ul>
+</p></details>
+
 ## README
 - **This plugin is not currently working**
 
