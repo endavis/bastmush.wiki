@@ -1,8 +1,12 @@
-## Table of Contents
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Screenshots](#screenshots)
-- [Help](#help)
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|miniwin_cp#introduction]]</li>
+<li>[[Installation|miniwin_cp#installation]]</li>
+<li>[[Screenshots|miniwin_cp#screenshots]]</li>
+<li>[[Help|miniwin_cp#help]]</li>
+</ul>
+</p></details>
 
 # Introduction
 
