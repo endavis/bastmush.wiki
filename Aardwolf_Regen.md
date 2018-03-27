@@ -9,18 +9,18 @@
 </ul>
 </p></details>
 
-## README
+# README
 - **This plugin is not currently working**
 
-## Introduction
+# Introduction
 * Author: Bast
 * This plugin will wear a regen ring when in a room that is added or when sleeping or when going client afk
 
-## Installation
+# Installation
 * see the [[Installation]] page, then load this plugin
 * The default command for this plugin is `regen`
 
-## Usage
+# Usage
 * will automatically get regen id when worn the first time
  ```
 add             : add current room as a regen room
@@ -28,7 +28,7 @@ remove          : remove current room as a regen room
 show            : show rooms
  ```
 
-## Help
+# Help
  ```
 /**
 This plugin is designed to wear the regen ring in certain rooms and when sleeping
