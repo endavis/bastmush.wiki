@@ -25,9 +25,9 @@
 [[images/gq/help.png]]
 
 # Screenshots
-- gq available
+- gq available<br>
 [[images/gq/gquest-avail.png]]
-- gq joined
+- gq joined<br>
 [[images/gq/gquest-joined.png]]
-- gq mobs
+- gq mobs<br>
 [[images/gq/gquest-mobs.png]]
