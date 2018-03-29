@@ -11,30 +11,26 @@
 </p></details>
 
 # Introduction
-
 - This plugin is the command line part of my new spellup plugin
 - Most of the actions can be done from the miniwin_spellup
 
 # Features
-
 - ability to add skills along with spells
 - disable/enable specific spellups
 - can have spellups that block other spellups from being activated
 - import/export settings
 - can keep settings through remort without having to readd spellups
 - Two options for spelling up others
-- pick spellups that you want to use on others
-- fast option which is basically the mud version of the spellup, It looks through all your spellups and casts the ones that can be cast on others and you have practiced
+  - pick spellups that you want to use on others
+  - fast option which is basically the mud version of the spellup, It looks through all your spellups and casts the ones that can be cast on others and you have practiced
 - Can toggle spells/skills to be spellups clientside although they are not spellups on the mudside, For example, stealth.
 
 # Installation
-
 - See the [[Installation]] Page
 - The default command for this plugin is `bsp`
 - for help on a specific command, "`bsp <cmd> help`"
 
 # Help
-
 - the default cmd alias is `bsp`
 - For spells with multiple words, surround the spell with single quotes or use the sn
 - to add a spell in a certain position, add a :position to the end of the spell, Example: `bsp sadd aid:1` to add aid to the first position
@@ -78,8 +74,8 @@
     autoprac                       : false                - auto practice skills/spells in your spellup list
     practo                         : 85                   - the percentage to practice spells to
 ```
-# Walkthrough
 
+# Walkthrough
 - This is the export of my current spellups
 ```
     # remove all self spellups
