@@ -15,7 +15,6 @@
 <li>[[eqSets]]<\li>
 <li>[[miniwin_cp]]<\li>
 <li>[[miniwin_double]]<\li>
-<li>[[miniwin_daily]]<\li>
 <li>[[miniwin_events]]<\li>
 <li>[[miniwin_eq]]<\li>
 <li>[[miniwin_example]]<\li>
@@ -43,7 +42,6 @@
 <li>[[areaDB]]<\li>
 <li>[[broadcast_cp]]<\li>
 <li>[[broadcast_double]]<\li>
-<li>[[broadcast_daily]]<\li>
 <li>[[broadcast_idle]]<\li>
 <li>[[broadcast_gq]]<\li>
 <li>[[broadcast_kills]]<\li>
