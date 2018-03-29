@@ -22,9 +22,9 @@
 <li>[[miniwin_events]]<\li>
 <li>[[miniwin_example]]<\li>
 <li>[[miniwin_gq]]<\li>
+<li>[[miniwin_help]]<\li>
 <li>[[miniwin_map]]<\li>
 <li>[[miniwin_moons]]<\li>
-<li>[[miniwin_help]]<\li>
 <li>[[miniwin_noexp]]<\li>
 <li>[[miniwin_quest]]<\li>
 <li>[[miniwin_spellup]]<\li>
