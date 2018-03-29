@@ -15,8 +15,8 @@
 <li>[[eqSets]]<\li>
 <li>[[miniwin_cp]]<\li>
 <li>[[miniwin_double]]<\li>
-<li>[[miniwin_events]]<\li>
 <li>[[miniwin_eq]]<\li>
+<li>[[miniwin_events]]<\li>
 <li>[[miniwin_example]]<\li>
 <li>[[miniwin_gq]]<\li>
 <li>[[miniwin_map]]<\li>
