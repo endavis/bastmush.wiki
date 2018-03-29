@@ -3,7 +3,7 @@
 <ul>
 <li>[[Introduction|miniwin_eq#introduction]]</li>
 <li>[[Installation|miniwin_eq#installation]]</li>
-<li>[[roubleshooting|miniwin_eq#troubleshooting]]</li>
+<li>[[Troubleshooting|miniwin_eq#troubleshooting]]</li>
 <li>[[Help|miniwin_eq#help]]</li>
 <li>[[Screenshots|miniwin_eq#screenshots]]</li>
 </ul>
