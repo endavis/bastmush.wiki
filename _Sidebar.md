@@ -5,6 +5,8 @@
 [[Tips For VI Users|TipsForVIUsers]]<br>
 [[FAQ]]<br>
 [[Creating Plugins Based On Bastmush|CreatingPluginsBasedOnBastmush]]<br>
+
+### Plugin Information
 <details><summary>Bastmush Plugins</summary>
 <p>
 <ul>
