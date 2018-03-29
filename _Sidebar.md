@@ -1,4 +1,4 @@
-# General Information
+### General Information
 [[Intro]]<br>
 [[Installation]]<br>
 [[Troubleshooting]]<br>
