@@ -60,6 +60,6 @@ Objects:  pluginfunctions_help
 ```
 
 # Screenshots
-- output of plugin list
+- output of plugin list<br>
 [[images/pluginlist/pluginlist.png]]
 
