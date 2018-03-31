@@ -5,7 +5,7 @@
 <li>[[Installation|StatMonitor#installation]]</li>
 <li>[[Help|StatMonitor#help]]</li>
 <li>[[Variables|StatMonitor#variables]]</li>
-<li>[[Sample Output|sample-output#screenshots]]</li>
+<li>[[Sample Output|StatMonitor#sample-output]]</li>
 </ul>
 </p></details>
 
