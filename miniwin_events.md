@@ -12,7 +12,7 @@
 
 - Author: Bast
 - This is a plugin that puts quests/gqs/cps into a tabbed miniwindow
-  - For a seperate window for Quests - see [[miniwin_quests]]
+  - For a seperate window for Quests - see [[miniwin_quest]]
   - For a seperate window for CPs - see [[miniwin_cp]]
   - For a seperate window for GQuests - see [[miniwin_gq]]
 - It will automatically update when a cp or gq mob is killed
