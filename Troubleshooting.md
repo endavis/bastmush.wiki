@@ -1,7 +1,15 @@
-# Troubleshooting plugins
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[General Information|Troubleshooting#general-information]]</li>
+<li>[[Miniwindows not showing|Troubleshooting#miniwindows-not-showing]]</li>
+<li>[[Whois Command or Tabs not showing in miniwin_stats|Troubleshooting##whois-command-over-and-over--or-tabs-not-showing-in-miniwin-stats]]</li>
+<li>[[Getting Help|Troubleshooting#getting-help]]</li>
+<li>[[My Config|Troubleshooting#my-config]]</li>
+</ul>
+</p></details>
 
-## General Information
-
+# General Information
 - the support files are required for most of the plugins to work
 - most of the plugins have debug options and can be toggled by typing `(plugincmd) debug`
 - delete the state file for the plugin and reload it
@@ -9,29 +17,25 @@
 - automatically fix your prompt, run `plugins load fix` then after a few seconds, run `fix prompt`
 - run `tags` and make sure Global Tags is on
 
-## Miniwindows not showing
-
+# Miniwindows not showing
 - Several Options
   1. Load miniwin_tabbar, it will show if a window is loaded
   1. run `<plugincmd> objects`, find the non help object and then run `<plugincmd> <object> show` and then `<plugincmd> <object> front`
   1. V6 and beyond: run `<plugincmd> windows` and it will show you if a window is hidden or not
 
-## whois command over and over, or tabs not showing in miniwin_stats
-
+# whois command over and over, or tabs not showing in miniwin_stats
 - set pagesize to 0 or something > 400
 - set nopretitle to "You will no longer see pretitles."
 - run `whois`
 - run `statdb comp` to see if the stat db was seeded
 
-## Getting Help
-
+# Getting Help
 - post a message in the mushclient forums (best place for help)
 - add an issue in the issue tracker on this web page
 - catch me on the mud
 - write a personal note to me or write a note on Tech
 
-## My Config
-
+# My Config
 - If all else fails, here is my mudside setup
 - my prompt is off
 - config
