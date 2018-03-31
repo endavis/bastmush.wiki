@@ -5,7 +5,7 @@
 <li>[[Installation|notes#installation]]</li>
 <li>[[Troubleshooting|notes#troubleshooting]]</li>
 <li>[[Help|notes#help]]</li>
-<li>[[Variables|notes#screenshots]]</li>
+<li>[[Variables|notes#variables]]</li>
 <li>[[Examples|notes#examples]]</li>
 </ul>
 </p></details>
