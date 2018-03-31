@@ -6,7 +6,7 @@
 <li>[[Troubleshooting|notes#troubleshooting]]</li>
 <li>[[Help|notes#help]]</li>
 <li>[[Variables|notes#screenshots]]</li>
-<li>[[Examples|notes#Examples]]</li>
+<li>[[Examples|notes#examples]]</li>
 </ul>
 </p></details>
 
