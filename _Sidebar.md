@@ -35,7 +35,7 @@
 <li>[[pluginlist]]<\li>
 <li>[[setupchar]]<\li>
 <li>[[StatDB]]<\li>
-<li>[[Stat Monitor]]<\li>
+<li>[[StatMonitor]]<\li>
 </p>
 </details>
 <details><summary>Internal bastmush Plugins (do not load these unless needed)</summary>
