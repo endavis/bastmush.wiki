@@ -1,11 +1,11 @@
-# Creating a plugin that uses Bastmush support files such as miniwin
-
-# Introduction
-
-Creating your own plugins based on Bastmush
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Process|CreatingPluginsBasedOnBastmush#process]]</li>
+</ul>
+</p></details>
 
 # Process
-
 - Create a directory under worlds/plugins for the new plugins (such as Test)
 - add this file into the directory as findbast.lua
 ```
