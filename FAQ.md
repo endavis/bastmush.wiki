@@ -1,11 +1,11 @@
-:toc:
-:toc-title: Table of Contents
-:toclevels: 99
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[I accidentally closed the "something" miniwindow|FAQ#i-accidentally-closed-the--something--miniwindow]]</li>
+</ul>
+</p></details>
 
-toc::[]
-
-== I accidentally closed the "something" miniwindow
-
+# I accidentally closed the "something" miniwindow
 Let's assume the events miniwindow
  . type `plugins miniwin` and find the plugin associated with that miniwindow
 ```
@@ -29,14 +29,12 @@ events
 miniwin_events_help
 ```
 the window would be `events`
-====
-. all miniwindows have the following commands:
-    - front  - bring the miniwindow to the front
-    - back   - send the miniwindow to the back
-    - show   - show the miniwindow
-    - hide   - hide the miniwindow
-    - toggle - toggle the miniwindow (hide if shown, show if hidden)
-    - reset  - reset the miniwindow
-. type `mev events show` and `mev events front` to see the window
-. If this doesn't work, then type `mev events reset`
-====
+- all miniwindows have the following commands:
+  - front  - bring the miniwindow to the front
+  - back   - send the miniwindow to the back
+  - show   - show the miniwindow
+  - hide   - hide the miniwindow
+  - toggle - toggle the miniwindow (hide if shown, show if hidden)
+  - reset  - reset the miniwindow
+- type `mev events show` and `mev events front` to see the window
+- If this doesn't work, then type `mev events reset`
