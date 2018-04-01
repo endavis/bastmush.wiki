@@ -44,10 +44,10 @@
 <li>[[areaDB]]<\li>
 <li>[[broadcast_cp]]<\li>
 <li>[[broadcast_double]]<\li>
-<li>[[broadcast_idle]]<\li>
 <li>[[broadcast_gq]]<\li>
-<li>[[broadcast_kills]]<\li>
+<li>[[broadcast_idle]]<\li>
 <li>[[broadcast_invmon]]<\li>
+<li>[[broadcast_kills]]<\li>
 <li>[[broadcast_noexp]]<\li>
 <li>[[broadcast_level]]<\li>
 <li>[[broadcast_runto]]<\li>
