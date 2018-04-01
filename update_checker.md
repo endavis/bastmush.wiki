@@ -23,7 +23,7 @@
     check           : check for an update for the Bastmush script package
 
 # Screenshots
-- The "Get It" button will open a browser to the website
-- The "Maybe Later" button will not show the window again until MUSHclient is restarted
-- The "Sleep" button will not show the window until the next version is available
+- The `Get It` button will open a browser to the website
+- The `Maybe Later` button will not show the window again until MUSHclient is restarted
+- The `Sleep` button will not show the window until the next version is available
 [[images/update/update.png]]
