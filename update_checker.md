@@ -14,10 +14,10 @@
 
 # Installation
 - See the [[Installation]] Page
-- The command for this plugin is "bup"
+- The command for this plugin is `bup`
 
 # Troubleshooting
-- check to make sure there is a BastmushChanges.txt file in the Bast folder
+- check to make sure there is a `BastmushChanges.txt` file in the Bast folder
 
 # Help
     check           : check for an update for the Bastmush script package
