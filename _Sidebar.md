@@ -50,10 +50,10 @@
 <li>[[broadcast_kills]]<\li>
 <li>[[broadcast_level]]<\li>
 <li>[[broadcast_noexp]]<\li>
-<li>[[broadcast_runto]]<\li>
 <li>[[broadcast_quest]]<\li>
-<li>[[broadcast_state]]<\li>
+<li>[[broadcast_runto]]<\li>
 <li>[[broadcast_spellsskills]]<\li>
+<li>[[broadcast_state]]<\li>
 <li>[[broadcast_whois]]<\li>
 <li>[[fix]]<\li>
 <li>[[update_checker]]<\li>
