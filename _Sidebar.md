@@ -48,8 +48,8 @@
 <li>[[broadcast_idle]]<\li>
 <li>[[broadcast_invmon]]<\li>
 <li>[[broadcast_kills]]<\li>
-<li>[[broadcast_noexp]]<\li>
 <li>[[broadcast_level]]<\li>
+<li>[[broadcast_noexp]]<\li>
 <li>[[broadcast_runto]]<\li>
 <li>[[broadcast_quest]]<\li>
 <li>[[broadcast_state]]<\li>
