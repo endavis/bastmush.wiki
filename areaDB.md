@@ -1,0 +1,36 @@
+<details><summary>Table Of Contents</summary>
+<p>
+<ul>
+<li>[[Introduction|areaDB#introduction]]</li>
+<li>[[Installation|areaDB#installation]]</li>
+<li>[[Troubleshooting|areaDB#troubleshooting]]</li>
+<li>[[Help|areaDB#help]]</li>
+</ul>
+</p></details>
+
+# Introduction
+
+- This plugin keeps areas in a DB
+- This plugins tables are located in [[aarddb]]
+
+# Installation
+
+- See the [[Installation]] Page
+- The command for this plugin is ardb
+
+# Troubleshooting
+
+- reset the db with `ardb refresh`
+
+# Help
+```
+    ------- Obtaining information on areas -------
+    lu              : lookup areas
+    keyword         : get areas by keyword
+    name            : get areas by name
+    level           : get areas by level
+    all             : get all areas
+    
+    ------- Gather info on areas -------
+    refresh         : refresh areas
+```
