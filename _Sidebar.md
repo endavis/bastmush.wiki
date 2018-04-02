@@ -68,7 +68,7 @@
 <li>[[aardutils]]<\li>
 <li>[[aarddb]]<\li>
 <li>[[chardb]]<\li>
-<li>[[eqdb]]<\li>
+<li>[[eqdb|eqdblua]]<\li>
 <li>[[ldplugin]]<\li>
 <li>[[miniwin]]<\li>
 <li>[[mastertab]]<\li>
