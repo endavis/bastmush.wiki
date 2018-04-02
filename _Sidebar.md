@@ -15,6 +15,7 @@
 <li>[[bast_spellup]]<\li>
 <li>[[combattracker]]<\li>
 <li>[[bast_hunt]]<\li>
+<li>[[eqDB]]<\li>
 <li>[[eqSets]]<\li>
 <li>[[miniwin_cp]]<\li>
 <li>[[miniwin_double]]<\li>
