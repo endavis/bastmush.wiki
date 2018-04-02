@@ -66,7 +66,6 @@
 <li>[[objectlua]]<\li>
 <li>[[aardutils]]<\li>
 <li>[[aarddb]]<\li>
-<li>[[colours]]<\li>
 <li>[[chardb]]<\li>
 <li>[[findfile]]<\li>
 <li>[[eqdb]]<\li>
