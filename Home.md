@@ -1,6 +1,7 @@
 A repository for Mushclient scripts.  Please see the [[Intro]] page.  If you would like to create plugins based on bastmush, please see [[CreatingPluginsBasedOnBastmush]]
 
-For the full changes in each version see: https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt
+The latest version will be at the [releases](https://github.com/endavis/bastmush/releases) page.
+For the full changes in each version see: [BastmushChanges](https://github.com/endavis/bastmush/blob/release/Bast/BastmushChanges.txt)
 
 KNOWN ISSUES:
  * if you are having issues with spellup or with the cp miniwin cutting off mobs or any of my plugins, first try this: put a %c at the end of your prompt (and bprompt) and turn off promptflags (`plugins load fix`, wait, `fix prompt`)
