@@ -11,7 +11,6 @@
 <p>
 <ul>
 <li>[[Aardwolf_Regen]]<\li>
-<li>[[Aardwolf_disarm]]<\li>
 <li>[[bast_spellup]]<\li>
 <li>[[combattracker]]<\li>
 <li>[[bast_hunt]]<\li>
@@ -85,6 +84,7 @@
 <p>
 <ul>
 <li>[[Potion Quaffer]]<\li>
+<li>[[Aardwolf_disarm]]<\li>
 </ul>
 </p>
 </details>
